@@ -12,7 +12,7 @@ let package = Package(
         .binaryTarget(
             name: "ZowieConversationSDK",
             url: "https://github.com/zowie-ai/conversation-sdk-ios/releases/download/2.1.1/ZowieConversationSDK.xcframework.zip",
-            checksum: "e562594b4b6b65348023e6b0e76d46f69bdf5fcacb1de5d3b231180b2f3252ad"
+            checksum: "bffc1fffa70357eea4f9f1fde71d541a940f75d9ffb0f10ebcbd2178132878f0"
         ),
     ]
 )
