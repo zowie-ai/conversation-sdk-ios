@@ -1,3 +1,8 @@
+## 2.1.1
+
+- Requires Xcode 26.4 or later.
+- Fixed: embedded content opens inside the chat instead of in the browser.
+
 ## 2.1.0
 
 - Added the `cartItemsModified` event.
